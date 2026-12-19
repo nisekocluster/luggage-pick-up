@@ -518,7 +518,6 @@ def send_daily_report():
         f"よろしくお願いいたします。\n\n"
         f"ヒルトン ニセコビレッジ - ラゲッジピックアップシステム\n"
         f"コンシエル・ベルデスク\n"
-        f"オルテガ・イエンリー\n"
         f"{'─' * 40}\n"
         f"Good evening,\n\n"
         f"Luggage Pick-up Requests — Hilton Niseko Village\n"
@@ -527,8 +526,7 @@ def send_daily_report():
         f"Please find the attached Excel file with the full details.\n\n"
         f"Best regards,\n\n"
         f"Hilton Niseko Village - Luggage Pick-Up System\n"
-        f"Concierge-Bell Desk\n"
-        f"Yenry Ortega"
+        f"Concierge-Bell Desk"
     )
 
     filename       = f"hilton-luggage-pick-up-{tomorrow_str}.xlsx"
